@@ -19,7 +19,7 @@ jobs:
       version-command: pnpm changeset:version
       publish-command: pnpm changeset:publish
       language: node
-      language-version: 21
+      language-version: 22
       prepare-command: pnpm build
       github-release-files: dist/flow_cloudflare_worker.js
     secrets:
